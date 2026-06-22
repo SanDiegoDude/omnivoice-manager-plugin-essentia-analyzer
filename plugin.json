@@ -1,0 +1,20 @@
+{
+  "id": "essentia-analyzer",
+  "name": "Essentia Enhanced Tags",
+  "version": "0.2.0",
+  "description": "Optional add-on: higher-quality genre / mood / instrument tags via Essentia's Discogs-EffNet + MTG-Jamendo models. When installed, the core merges these over the built-in analyzer's tags. Linux x86_64 / macOS only; no UI of its own.",
+  "author": "OmniVoice",
+  "license": "AGPL-3.0 (Essentia) / MIT (plug-in glue)",
+  "homepage": "https://essentia.upf.edu/",
+  "source": "https://github.com/SanDiegoDude/omnivoice-manager-plugin-essentia-analyzer",
+  "isolation": "sidecar",
+  "entrypoint": "sidecar.py",
+  "python": ".venv/bin/python",
+  "gpu": false,
+  "official": false,
+  "kind": "service",
+  "capabilities": ["enhance_audio_tags"],
+  "provides": ["enhance_audio_tags"],
+  "consumes": [],
+  "platforms": ["linux-x86_64", "macos-arm64", "macos-x86_64"]
+}
